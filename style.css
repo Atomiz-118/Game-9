@@ -138,3 +138,25 @@ dialog ol{margin:0;padding-inline-start:1.4em}
 /* answer feedback: the whole card turns green (correct) or red (wrong) */
 .lane .opt.ok{background:linear-gradient(#5df2b4 0 42%,#13a56b 42%);border-color:#b9ffe1;color:#fff;text-shadow:0 1px 2px #00000066;box-shadow:0 0 18px #34e6a0,0 4px 0 #0a6b45}
 .lane .opt.bad{background:linear-gradient(#ff7a8f 0 42%,#d11f43 42%);border-color:#ffc2cc;color:#fff;text-shadow:0 1px 2px #00000066;box-shadow:0 0 18px #ff4d6d,0 4px 0 #861029}
+
+/* استایل فوتر سازنده */
+#site-footer {
+  position: absolute;
+  bottom: 15px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.6); /* رنگ سفید محو برای هماهنگی با تم */
+  font-family: inherit;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  z-index: 10;
+  pointer-events: none; /* جلوگیری از مسدود کردن کلیک‌های احتمالی */
+}
+
+#site-footer strong {
+  color: #ff33b5; /* استفاده از رنگ صورتی نئونی دکمه‌ها برای اسم */
+  font-weight: bold;
+  text-shadow: 0 0 8px rgba(255, 51, 181, 0.5); /* افکت درخشش نئونی */
+  pointer-events: auto;
+}
