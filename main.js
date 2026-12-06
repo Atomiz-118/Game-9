@@ -65,7 +65,7 @@ function menu() {
   cancelAnimationFrame(raf); mode = 'menu'; scr.className = 'menu';
   const [w, l] = EX[Math.random() * EX.length | 0], name = localStorage.getItem(NAME_KEY) || 'بازیکن';
   const can = S.ship && SHIPS[S.ship] && !S.over && S.i > 0 && S.i < N, best = Math.max(0, ...recs().map(r => r.s));
-  scr.innerHTML = `<div class="mh"><h1 class="mt">آموزش فعل مضارع</h1><p class="ms">فارسی پایهٔ نهم · بازی مرحله‌به‌مرحله</p></div>
+  scr.innerHTML = `<div class="mh"><h1 class="mt">آموزش فعل مضارع</h1><p class="ms">فارسی پایهٔ هشتم · بازی مرحله‌به‌مرحله</p></div>
     <div class="hero"><strong>${w}</strong><span>${l}</span></div>
     <div class="mc"><div class="mrow"><button class="mbtn" id="nm">${name}</button><div class="mbtn chip">بهترین: ${fa(best)}</div></div>
       <button class="mbtn go" id="new">🚀 شروع بازی</button>
